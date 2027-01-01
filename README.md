@@ -13,3 +13,7 @@
 - 두 서킷의 자료는 공개 저장소 [virusog/midbar-gp-source](https://github.com/virusog/midbar-gp-source)(MIT)와 [linyinan11111-dotcom/Nordschleife-Unity](https://github.com/linyinan11111-dotcom/Nordschleife-Unity)에 정리된 것을 읽어 고쳐 썼습니다.
 
 나머지 코스의 출처는 게임의 설정 맨 아래에 있습니다.
+
+## 물리엔진
+
+[Jolt Physics](https://github.com/jrouwe/JoltPhysics.js) 1.1.2, Copyright (c) 2022-2024 Jorrit Rouwe, MIT License. 전문은 [JOLT-LICENSE.txt](JOLT-LICENSE.txt)에 있습니다.
